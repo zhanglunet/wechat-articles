@@ -5,27 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>别再往知识库里倒文档了</title>
 <style>
-body { font-size: 17px; line-height: 1.8; color: #333; max-width: 640px; margin: 0 auto; padding: 0 16px; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
-h1 { font-size: 24px; line-height: 1.4; margin: 24px 0 8px; }
-h2 { font-size: 20px; line-height: 1.5; margin: 28px 0 8px; }
-p { margin: 12px 0; }
-.byline { font-size: 14px; color: #888; margin: 0 0 20px; }
-blockquote { margin: 16px 0; padding: 12px 16px; border-left: 3px solid #2e8b57; background: #f7f7f7; color: #555; }
-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; line-height: 1.6; }
-th, td { border: 1px solid #dddddd; padding: 8px 10px; text-align: left; vertical-align: top; }
-th { background: #f7f7f7; }
-img { max-width: 100%; }
-.figcap { font-size: 14px; color: #888; text-align: center; margin: 4px 0 20px; }
-ul { margin: 12px 0; padding-left: 22px; }
-li { margin: 6px 0; }
-strong { color: #222; }
+body { font-size: 17px; line-height: 1.9; color: #2b2b2b; max-width: 640px; margin: 0 auto; padding: 0 18px; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; text-align: justify; letter-spacing: 0.01em; }
+h1 { font-size: 23px; line-height: 1.45; margin: 28px 0 10px; color: #1a1a1a; letter-spacing: 0.01em; }
+.lead { color: #595959; }
+h2 { font-size: 19px; line-height: 1.6; margin: 36px 0 12px; padding-left: 12px; border-left: 4px solid #2e8b57; color: #1a1a1a; letter-spacing: 0.02em; }
+p { margin: 14px 0; }
+.byline { font-size: 13px; color: #999; margin: 6px 0 22px; padding-bottom: 16px; border-bottom: 1px solid #eeeeee; letter-spacing: 0.04em; }
+blockquote { margin: 18px 0; padding: 14px 18px; border-left: 3px solid #2e8b57; border-radius: 0 6px 6px 0; background: #f4f8f5; color: #444444; line-height: 1.85; }
+table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 15px; line-height: 1.6; }
+th, td { border: 1px solid #dddddd; padding: 10px 12px; text-align: left; vertical-align: top; }
+th { background: #eaf3ec; color: #1a1a1a; }
+img { display: block; max-width: 100%; margin: 18px auto 6px; border-radius: 6px; }
+.figcap { font-size: 13px; color: #999; text-align: center; margin: 6px 0 24px; letter-spacing: 0.03em; }
+ul, ol { margin: 14px 0; padding-left: 24px; }
+li { margin: 8px 0; line-height: 1.8; }
+strong { color: #111111; }
+a { color: #2e8b57; text-decoration: none; }
+hr { border: none; border-top: 1px solid #e5e5e5; margin: 28px 0; }
+code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 0.88em; background: #f2f2f2; color: #333333; padding: 2px 5px; border-radius: 4px; }
+pre { background: #f6f6f6; border: 1px solid #e8e8e8; border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: 14px; line-height: 1.7; }
+pre code { background: none; padding: 0; border: none; }
 </style>
 </head>
 <body>
 <div>
 <h1>别再往知识库里倒文档了</h1>
 <p class="byline">作者：张路 ｜ 2026-11-25 ｜ 来源：本文浓缩自《项目知识库：从“存不下”到“换人能复跑”——背景、演进、证据与实践》（约 3.9 万字）</p>
-<p>先说最扎心的一句：大部分知识库不是死于没人写，而是死于写完了没人用。</p>
+<p class="lead">先说最扎心的一句：大部分知识库不是死于没人写，而是死于写完了没人用。</p>
 <p>新人接手一个老系统，Wiki 里什么都有，就是找不到要改的那一行；搜出来的十篇文档里三个数字互相矛盾，到底信哪个，没人说得清。于是 Wiki 越写越厚，人越来越不信，最后谁也不翻了。</p>
 <p>这篇讲四件事：三代知识库是怎么烂尾的；2026 年 4 月一个帖子为什么让所有人回头看这个问题；学界到底测出了什么，正反两面；以及一个能跑通的做法、两个公开案例、四条铁律。数字全部带出处。</p>
 
