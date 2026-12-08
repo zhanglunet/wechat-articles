@@ -24,12 +24,12 @@ STATUSES = {
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SLUG_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
 
-# Pins for the imported v2 article. Updating the prose means updating these.
+# Pins for the imported v2.1 article. Updating the prose means updating these.
 PINNED = {
     "2026-11-15-github-trend-workflow": {
-        "markdown_sha256": "5e95d707ed08a5bd46c291b68ab9a61aeeb44400d6df0f5f24a70ce071a6f34f",
-        "html_sha256": "5976dadd83e2560f3b2b8ef4c19fa2d63cfd8672c8e128c4f785665ef96eac05",
-        "chapters": 8,
+        "markdown_sha256": "10abb8e0a0b4677af646322b8b9cbee0471d56c6cd7b39d107f5f6e1f0b38545",
+        "html_sha256": "f6467171778e77d58947b3ea509a43e21e316b84f7b0043b8bca87929b2fd12e",
+        "chapters": 9,
         "cases": 5,
         "table_data_rows": [5, 7, 16],
         "files": {
@@ -44,13 +44,14 @@ PINNED = {
 
 MARKERS = (
     "default_pr_gate",
-    "PRD-441",
+    "PRD-597",
     "REVIEW_INCOMPLETE",
-    "24 个核心仓库",
-    "23 个持续演进仓",
+    "28 个核心仓库",
+    "27 个持续演进仓",
     "115 个 PR",
     "2026-10-18",
     "2026-11-15",
+    "2026-12-08",
     "mksglu/context-mode",
     "debpalash/VoiceStudio",
     "HKUDS/CLI-Anything",
@@ -465,11 +466,11 @@ def check_article(entry: dict, errors: list[str]) -> None:
     pin = PINNED.get(slug)
     if pin:
         if sha256(markdown) != pin["markdown_sha256"] or sha256(html) != pin["html_sha256"]:
-            fail(errors, f"{slug} 与已导入的 v2 全文哈希不一致")
+            fail(errors, f"{slug} 与已导入的 v2.1 全文哈希不一致")
         if chapters != pin["chapters"] or cases != pin["cases"]:
-            fail(errors, f"{slug} 的章节或案例数量偏离 v2")
+            fail(errors, f"{slug} 的章节或案例数量偏离 v2.1")
         if expected_rows != pin["table_data_rows"]:
-            fail(errors, f"{slug} 的三张表行数偏离 v2：{expected_rows}")
+            fail(errors, f"{slug} 的三张表行数偏离 v2.1：{expected_rows}")
         for rel_file, digest in pin["files"].items():
             target = directory / rel_file
             if not target.is_file() or sha256(target) != digest:
