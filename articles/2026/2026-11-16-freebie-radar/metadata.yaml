@@ -2,17 +2,17 @@ slug: 2026-11-16-freebie-radar
 title: 自己搭一个免费资源雷达
 author: 张路
 source: https://github.com/zhanglunet/freebie-radar
-version: "1.0"
-version_date: "2026-11-16"
+version: "1.1"
+version_date: "2026-12-08"
 status: drafting
-status_note: 正在写，还没进公众号草稿箱。
+status_note: 仓库已更新至 v1.1，公众号草稿仍为 v1.0 旧文，发布前须重建草稿。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
   chapters: 7
   cases: 3
   tables: 2
-  table_data_rows: [5, 6]
+  table_data_rows: [5, 4]
 files:
   markdown: article.md
   html: article.html
@@ -31,5 +31,5 @@ infographic:
   source: ""
   credit: ""
 integrity:
-  markdown_sha256: bf5115a0473a691552b5848f2a5e544f410ce365d19857ebcfff1e1518376d29
-  html_sha256: a8a44467362de801efb75165edfba8b5b7a7a0b4361b3a2d4fe88e0b437c44f3
+  markdown_sha256: c4a868ae52d9f0d8e214179966edfbdce4b08a793c30050bc6481e9ae287ac0b
+  html_sha256: ef2b3c764a192b9fec93873642fbc09bc58423eb211fd6b12133518d08c4f843
