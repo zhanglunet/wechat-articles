@@ -17,4 +17,5 @@ articles:
     source: https://req-code-kb.pages.dev/
     version: "1.0"
     version_date: "2026-11-25"
-    status: drafting
+    first_published: "2026-12-08"
+    status: published
