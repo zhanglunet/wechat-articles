@@ -1,0 +1,35 @@
+slug: 2026-12-09-live-product-agentic-ai
+title: 活产品：会自己长大的软件
+author: 张路
+source: https://github.com/zhanglunet/livepowers
+version: "1.0"
+version_date: "2026-12-09"
+status: drafting
+status_note: 初稿已写完，待作者选草稿标题与封面、确认正文图后建草稿。封面为占位图，待作者定。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 10
+  cases: 2
+  tables: 2
+  table_data_rows: [6, 5]
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: magazine
+  path: assets/cover-magazine-16x9.jpg
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: ""
+  png_width: 0
+  png_height: 0
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: 6d15614b4dcc84f19ca8c92a18fc2daac5d31351edfd8be4bf53a9a2c57f6304
+  html_sha256: 89fcfa203785a35395af5cb43311814485976cf35e1a6e54038d26a2df71dbad

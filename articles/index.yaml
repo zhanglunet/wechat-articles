@@ -19,3 +19,12 @@ articles:
     version_date: "2026-11-25"
     first_published: "2026-12-08"
     status: published
+  - slug: 2026-12-09-live-product-agentic-ai
+    year: 2026
+    path: 2026/2026-12-09-live-product-agentic-ai
+    title: 活产品：会自己长大的软件
+    author: 张路
+    source: https://github.com/zhanglunet/livepowers
+    version: "1.0"
+    version_date: "2026-12-09"
+    status: drafting
