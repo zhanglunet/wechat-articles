@@ -5,6 +5,7 @@ source: https://github.com/zhanglunet/livepowers
 version: "1.0"
 version_date: "2026-12-09"
 first_published: "2026-12-09"
+wechat_url: https://mp.weixin.qq.com/s/2Ya34I4UYZmSQv5fxeqCGw
 status: published
 status_note: 已发布。发布日期以公众号后台为准。
 editor_source: markdown
