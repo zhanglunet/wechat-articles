@@ -27,4 +27,5 @@ articles:
     source: https://github.com/zhanglunet/livepowers
     version: "1.0"
     version_date: "2026-12-09"
-    status: drafting
+    first_published: "2026-12-09"
+    status: published
