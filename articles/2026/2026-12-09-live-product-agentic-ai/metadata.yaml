@@ -4,8 +4,9 @@ author: 张路
 source: https://github.com/zhanglunet/livepowers
 version: "1.0"
 version_date: "2026-12-09"
-status: drafting
-status_note: 初稿已写完，封面已换正式图，待作者确认后建草稿。
+first_published: "2026-12-09"
+status: published
+status_note: 已发布。发布日期以公众号后台为准。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
