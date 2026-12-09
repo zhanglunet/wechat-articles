@@ -1,0 +1,35 @@
+slug: 2026-11-18-excel-ai-analyst
+title: 大表哥：你的表格伴侣
+author: 张路
+source: https://github.com/zhanglunet/excel-ai-analyst
+version: "1.1"
+version_date: "2026-12-08"
+status: drafting
+status_note: 仓库已更新至 v1.1（2026-12-08）。公众号草稿仍为 v1.0 旧文（2026-11-24 建），发布前须重建草稿。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 7
+  cases: 3
+  tables: 3
+  table_data_rows: [2, 3, 4]
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: magazine
+  path: assets/cover-magazine-16x9.jpg
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: ""
+  png_width: 0
+  png_height: 0
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: d7dec801e162a87c4ee6602ac1511d57d43ab77e6cbc9831bf07a162996d8ee8
+  html_sha256: 3911acc574510434b3b7710c31d16cd3517d81640df2f3b50d9a11e5e5b38c1c
