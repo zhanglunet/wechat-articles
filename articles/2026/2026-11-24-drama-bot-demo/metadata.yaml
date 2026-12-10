@@ -4,8 +4,9 @@ author: 张路
 source: https://video.anp.pub/
 version: "1.0"
 version_date: "2026-11-24"
-status: draft_created_unpublished
-status_note: 已进公众号草稿箱，未发布。2026-12-10 用户定删 §八，故事在 §七 结束。2026-12-10 用户定 §七“正在跑”改软。
+first_published: "2026-12-10"
+status: published
+status_note: 已发布。发布日期 2026-12-10。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:

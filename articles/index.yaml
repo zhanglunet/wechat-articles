@@ -17,7 +17,8 @@ articles:
     source: https://video.anp.pub/
     version: "1.0"
     version_date: "2026-11-24"
-    status: draft_created_unpublished
+    first_published: "2026-12-10"
+    status: published
   - slug: 2026-11-25-project-kb
     year: 2026
     path: 2026/2026-11-25-project-kb
