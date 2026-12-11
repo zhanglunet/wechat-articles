@@ -1,0 +1,35 @@
+slug: 2026-12-11-nano-banana-3-poster
+title: 一张图拆成 47 个图层，海报工作台会被替代吗
+author: 张路
+source: https://github.com/zhanglunet/general-poster-workbench
+version: "1.0"
+version_date: "2026-12-11"
+status: drafting
+status_note: 草稿未建。标题与封面待作者选定后建草稿。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 8
+  cases: 2
+  tables: 2
+  table_data_rows: [6, 7]
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: magazine
+  path: assets/cover-magazine-16x9.jpg
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: ""
+  png_width: 0
+  png_height: 0
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: b71c62641599106f02826c8026cbeae956e3c70f4d00f6e700c68e08966809db
+  html_sha256: 43b14e5529e421e24ac02703c98a8d53d15d8d48f0cd904780b524e39249158e
