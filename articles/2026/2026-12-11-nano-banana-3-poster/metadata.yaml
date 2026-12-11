@@ -4,8 +4,8 @@ author: 张路
 source: https://github.com/zhanglunet/general-poster-workbench
 version: "1.0"
 version_date: "2026-12-11"
-status: drafting
-status_note: 草稿未建。标题与封面待作者选定后建草稿。
+status: draft_created_unpublished
+status_note: 草稿已建，未发布。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
