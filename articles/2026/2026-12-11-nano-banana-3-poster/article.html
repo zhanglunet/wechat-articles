@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一张图拆成 47 个图层，海报工作台会被替代吗</title>
+</head>
+<body style="margin:0;padding:0;background:#ffffff;">
+<div style="max-width:640px;margin:0 auto;padding:24px 20px 40px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.8;color:#2b2b2b;text-align:justify;letter-spacing:0.01em;">
+<h1 style="font-size:23px;line-height:1.45;margin:28px 0 10px;color:#1a1a1a;letter-spacing:0.01em;">一张图拆成 47 个图层，海报工作台会被替代吗</h1>
+<p style="font-size:13px;color:#999999;margin:6px 0 22px;padding-bottom:16px;border-bottom:1px solid #eeeeee;letter-spacing:0.04em;">来源：https://github.com/zhanglunet/general-poster-workbench</p>
+<p>12 月 8 日，谷歌发布了 Nano Banana 3。官方的说法是，这是 "our best image model yet"——迄今最好的图像模型。但这句话的重点不在"最好"，而在"不一样"：它不再只管把图画出来，还管把图拆开、改掉、再装回去。</p>
+<p>一张图，点一下，拆成几十个图层：背景、物体、文字各归各层，被挡住的部分自动补全。改一个物体的颜色，只动这个物体，别的地方一个像素都不动。字能指定字体改，图能直接出透明底，还能导出可以继续编辑的 SVG。</p>
+<p>消息一出，做海报的人心里都咯噔一下：模型都到这份上了，海报工作台还有存在的必要吗？</p>
+<p style="color:#595959;">先说结论：不在同一层，替代不了。但有两个说法要打折，有一步实测值得马上做。</p>
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">一、先说发生了什么：模型从"画画"跨到"编辑"</h2>
+<p>Nano Banana 是谷歌图像模型的系列名。第一代 2025 年 8 月发布，第二代今年早些时候发布，第三代就是 12 月 8 日的 Nano Banana 3。按 DeepMind 模型卡的说法，它的基模仍是 Gemini 3.6 Flash——画质的底子没换，换的是干的活。</p>
+<p>以前的图像模型像一个画画的人：你说一句，它画一张。画完了，图就是一张死的、扁平的光栅图：前景、文字、背景全焊在一起。想改其中一个字？对不起，得整张重画，或者进 PS 手工抠。</p>
+<p>Nano Banana 3 想干的，是从"画画"跨到"编辑"。谷歌官方博客的说法是：更好地理解图片里的内容、可以反复调整的创作控制、精确到物体级别的编辑、透明背景、更高的输出质量。换句话说，模型开始理解一张图里面有什么：哪个是主体，哪个是背景，哪块是文字，上下层之间谁挡了谁。</p>
+<p>它已经在 Gemini App、Google Search、AI Studio、API、Flow、Pics 等渠道逐步开放。所有输出都带 SynthID 隐形水印和 C2PA 凭证——这是谷歌给"这张图是 AI 做的"留的证据。</p>
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">二、它到底新在哪：六件事</h2>
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;line-height:1.6;">
+<tr><th style="border:1px solid #dddddd;background:#eaf3ec;color:#1a1a1a;padding:10px 12px;text-align:left;vertical-align:top;">能力</th><th style="border:1px solid #dddddd;background:#eaf3ec;color:#1a1a1a;padding:10px 12px;text-align:left;vertical-align:top;">具体做法</th></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">点选改物</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">点、涂，或者一句话，只改目标物体，其余像素几乎不动</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">原生分层</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">平面图拆成背景、物体、文字等图层，自动补全被遮挡的部分</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">透明背景</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">透明背景 PNG 直出，贴纸、图标、素材直接就能用</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">改色改字</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">报 hex 色号改色，指定字体改字</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">多轮一致</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">多轮编辑下来，角色、场景保持一致，不越改越跑偏</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">SVG 导出</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">API 可导出带文字的可编辑 SVG，文字还是文字</td></tr>
+</table>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">表 1：Nano Banana 3 的六个新能力。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/google-official-layers.png" alt="分层示例：客厅照片拆成 6 个图层" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 1：谷歌官方示例——一张客厅照片被拆成 6 个图层：背景、盆栽、地毯、沙发、扶手椅、茶几各归一层，遮挡处自动补全。图片来源：Google Cloud 官方博客。</p>
+<p>另外两个数字：原生 1K、2K 输出，最高可放大到 8K。</p>
+<p>打个比方。以前的模型像湿油画：颜料混在一起，改一块就得整张重画。现在的模型像数字合成台：每样东西单独一层，动哪层是哪层。变的不是画得好不好看，是图的结构——从一张焊死的画，变成了一套可以拆、可以改的零件。</p>
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">三、一张角色设定图，拆出 47 个部件</h2>
+<p><strong style="color:#111111;">案例 1：</strong>@misakagogogo 拿一张角色设定图试了一下：拆出 47 个像素对齐的部件。刘海、7 层果冻眼、5 层口型、衣服和头发各自分层，每一个部件的边缘都对得严丝合缝。</p>
+<p>拆完直接喂给零 SDK 的 WebGL2 Live2D Studio，跑起物理效果和 ARKit 表情跟踪——一张静态的角色设定图，直接变成了能动的 Live2D 角色。这条动态点赞破 4k。</p>
+<p>为什么这件事难？以前拆层是人工活，得在 PS 里一层一层抠，眼睛、口型这种小部件最费手；而且抠完的边缘常常对不齐，动起来会露馅。模型一次拆完，像素对齐，挡住的部分自动补全，拆出来的层直接能用。</p>
+<p>一句话：以前"拆层"是手艺，现在"拆层"是按一下按钮。</p>
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">四、26 层初音未来，和一张图变 3D 短视频</h2>
+<p><strong style="color:#111111;">案例 2：</strong>@cyhhuan 拆了 26 层透明部件，加一段代码管线，做出可交互、带物理的网页端初音未来 Live2D，全程没开 PS、没进 Cubism。</p>
+<p>同类的例子还有几个。@Moblacksoil 拿一张路人街拍，整套穿搭"扒"成干净透明的单品，放大 300%，织唛上的字都接得住。@maobao_ai 开源了一个 2.5D 视差 Skill：一张静态图生成 60FPS 的干净透明图层加 3D 景深短视频，代码全开源，能在 Antigravity 里跑。@LerSentAI 的宝可梦卡片也做了 2.5D 视差。</p>
+<p>这些案例的共同点是：拆出来的层不是看看而已，是能直接当生产素材用的——喂给 Live2D，喂给视差引擎，喂给网页。分层这件事，从"修图技巧"变成了"生产接口"。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/google-official-transparent-stickers.png" alt="透明背景示例：火箭贴纸" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 2：谷歌官方示例——一句话生成火箭贴纸，不透明底与透明底两种输出；透明底可直接当素材用。图片来源：Google Cloud 官方博客。</p>
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">五、逐项对照：模型和工作台，到底谁干什么</h2>
+<p>先打个比方。Nano Banana 3 是颜料和画笔，海报大师是画室加审稿流程。颜料和画笔管一张图怎么变；画室管一张海报怎么做出来、谁审、谁点头、怎么改版、怎么留痕。这两样东西不在同一层。</p>
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;line-height:1.6;">
+<tr><th style="border:1px solid #dddddd;background:#eaf3ec;color:#1a1a1a;padding:10px 12px;text-align:left;vertical-align:top;">能力</th><th style="border:1px solid #dddddd;background:#eaf3ec;color:#1a1a1a;padding:10px 12px;text-align:left;vertical-align:top;">Nano Banana 3（模型）</th><th style="border:1px solid #dddddd;background:#eaf3ec;color:#1a1a1a;padding:10px 12px;text-align:left;vertical-align:top;">海报大师（工作台）</th></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">分层</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">自动拆，背景、物体、文字分层，遮挡自动补全</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">人工编：layercraft-cli、project-v2 是人工编排的结构化图层</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">局部编辑</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">点、涂、文字描述改像素，其余像素几乎不动</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">改记录：PRD-245 编辑记录 op 词表，每一步留痕、可回滚</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">改色改字</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">报 hex 色号、指定字体名就能改</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">没有这条路：仓库无 SVG 输出，文字改不了</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">动效</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">Live2D、视差短视频有社区案例</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">PRD-072 hyperframes（静态海报转动效短视频）、PRD-087 创作者工作台（数字人）；无 Live2D/parallax</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">多轮一致性</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">靠模型：角色一致、场景一致</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">靠流程：PRD-386 重放漂移验证、PRD-455 监督台、PRD-491 技能评估闸门</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">评审与留痕</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">没有</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">有：PRD-432 评审流水线、455 监督台、编辑审计、协同会话</td></tr>
+<tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">定位</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">颜料和画笔：管一张图怎么变</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">画室加审稿流程：管一张海报怎么做出来、谁审、谁点头、怎么改版、怎么留痕</td></tr>
+</table>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">表 2：Nano Banana 3 与海报大师逐项对照。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/google-official-mask-edit.png" alt="遮罩编辑示例：手提包" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 3：谷歌官方示例——同一个遮罩，两种改法：黑色手提包只改了提带部分，包身其余像素几乎不动。图片来源：Google Cloud 官方博客。</p>
+<p>模型强在"变"，工作台强在"管"。模型一次能变一张图，变完就完了；工作台要管的是一张海报从需求到交付的全过程：改了哪一版、谁点头了、哪里漂移了、哪条技能没过闸。这些事不在模型的能力范围里，也不在它的产品形态里。</p>
+<p>最关键的一句是：模型拆出的层是 PNG，是像素；工作台的层是结构，是记录。一张 PNG 能被改，但改完没有记录；工作台的每一次改，都有操作、有时间、有理由，能回滚、能审计。改图和交活，是两件事。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/infographic-layers-vs-workbench.png" alt="信息图：模型和工作台不在同一层" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 4：模型和工作台不在同一层——模型强在“变”，工作台强在“管”。信息图：本文制作。</p>
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">六、两个说法要打折</h2>
+<p>第一个说法："价格与 2.1 持平"。存疑。谷歌官方通稿没公布单价，这个说法来自二手报道。做预算之前，先查 Gemini API 定价页。</p>
+<p>第二个说法："分层"本身容易误导。拆出的是 PNG 图层，里面的文字还不能当文字改。"分层"的意思是"图被切成了几张透明的 PNG"，不是"文字变成了可编辑的文本"。想真改文字，只有走 SVG 那条路：API 导出带文字的 SVG，文字还是文字，才能改字体、改文案。分层不等于能改字，这句话值得钉在墙上。</p>
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">七、结尾：最实在的一步，是拿一张自家海报实测拆层</h2>
+<p>别争论替代不替代，做一次实测就清楚了：拿一张自家海报，丢给 Nano Banana 3 拆层，看拆出来的透明图层能不能直接喂进 project-v2 和 hyperframes。</p>
+<p>如果能喂进去，模型就成了工作台的一道工序：上游负责拆，下游负责编排、评审、交付。工作台不用自己长出拆层能力，也不用担心被替代——它管的，仍然是模型管不了的那部分。</p>
+<p>如果喂不进去，比如图层语义对不上、边缘不够干净、文字层没法用，那缺口清单就有了，下一轮工作就知道往哪使劲。</p>
+<p>模型从"画画"跨到"编辑"，是好事。画笔越好，画室越值钱——前提是画室知道自己卖的不是颜料，是出活的规矩。</p>
+<hr style="border:none;border-top:1px solid #e5e5e5;margin:28px 0;">
+<h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">参考文献</h2>
+<p style="font-size:14px;line-height:1.8;word-break:break-all;">1. Google. "Nano Banana 3 brings new image tools to Gemini." Google 官方博客，2026-12-08. <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" style="color:#2e8b57;text-decoration:none;">https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/</a></p>
+<p style="font-size:14px;line-height:1.8;word-break:break-all;">2. Google DeepMind. "Nano Banana 3 — Model Card." 2026-12. <a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf" style="color:#2e8b57;text-decoration:none;">https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf</a></p>
+<p style="font-size:14px;line-height:1.8;word-break:break-all;">3. VentureBeat. "Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API." <a href="https://venturebeat.com/ai/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api" style="color:#2e8b57;text-decoration:none;">https://venturebeat.com/ai/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api</a></p>
+<p style="font-size:14px;line-height:1.8;word-break:break-all;">4. TechCrunch. "Google's Nano Banana 3 adds layers to take on pro image editing." 2026-12-08. <a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/" style="color:#2e8b57;text-decoration:none;">https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</a></p>
+<p style="font-size:14px;line-height:1.8;word-break:break-all;">5. AI捏世界. 《Google 放大招！一张图片直接拆成几十个图层，Live2D、3D 动画都能玩了》. 微信公众号，2026-12-10. <a href="https://mp.weixin.qq.com/s/fXQnPuxppC926XqGNJOm5Q" style="color:#2e8b57;text-decoration:none;">https://mp.weixin.qq.com/s/fXQnPuxppC926XqGNJOm5Q</a></p>
+<p style="font-size:14px;line-height:1.8;word-break:break-all;">6. general-poster-workbench. <a href="https://github.com/zhanglunet/general-poster-workbench" style="color:#2e8b57;text-decoration:none;">https://github.com/zhanglunet/general-poster-workbench</a></p>
+</div>
+</body>
+</html>
