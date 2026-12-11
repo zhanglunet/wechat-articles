@@ -29,6 +29,9 @@
 <tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">SVG 导出</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">API 可导出带文字的可编辑 SVG，文字还是文字</td></tr>
 </table>
 <p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">表 1：Nano Banana 3 的六个新能力。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/google-official-layers.png" alt="分层示例：客厅照片拆成 6 个图层" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 1：谷歌官方示例——一张客厅照片被拆成 6 个图层：背景、盆栽、地毯、沙发、扶手椅、茶几各归一层，遮挡处自动补全。图片来源：Google Cloud 官方博客。</p>
 <p>另外两个数字：原生 1K、2K 输出，最高可放大到 8K。</p>
 <p>打个比方。以前的模型像湿油画：颜料混在一起，改一块就得整张重画。现在的模型像数字合成台：每样东西单独一层，动哪层是哪层。变的不是画得好不好看，是图的结构——从一张焊死的画，变成了一套可以拆、可以改的零件。</p>
 <h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">三、一张角色设定图，拆出 47 个部件</h2>
@@ -40,6 +43,9 @@
 <p><strong style="color:#111111;">案例 2：</strong>@cyhhuan 拆了 26 层透明部件，加一段代码管线，做出可交互、带物理的网页端初音未来 Live2D，全程没开 PS、没进 Cubism。</p>
 <p>同类的例子还有几个。@Moblacksoil 拿一张路人街拍，整套穿搭"扒"成干净透明的单品，放大 300%，织唛上的字都接得住。@maobao_ai 开源了一个 2.5D 视差 Skill：一张静态图生成 60FPS 的干净透明图层加 3D 景深短视频，代码全开源，能在 Antigravity 里跑。@LerSentAI 的宝可梦卡片也做了 2.5D 视差。</p>
 <p>这些案例的共同点是：拆出来的层不是看看而已，是能直接当生产素材用的——喂给 Live2D，喂给视差引擎，喂给网页。分层这件事，从"修图技巧"变成了"生产接口"。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/google-official-transparent-stickers.png" alt="透明背景示例：火箭贴纸" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 2：谷歌官方示例——一句话生成火箭贴纸，不透明底与透明底两种输出；透明底可直接当素材用。图片来源：Google Cloud 官方博客。</p>
 <h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">五、逐项对照：模型和工作台，到底谁干什么</h2>
 <p>先打个比方。Nano Banana 3 是颜料和画笔，海报大师是画室加审稿流程。颜料和画笔管一张图怎么变；画室管一张海报怎么做出来、谁审、谁点头、怎么改版、怎么留痕。这两样东西不在同一层。</p>
 <table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;line-height:1.6;">
@@ -53,8 +59,14 @@
 <tr><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">定位</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">颜料和画笔：管一张图怎么变</td><td style="border:1px solid #dddddd;padding:10px 12px;text-align:left;vertical-align:top;">画室加审稿流程：管一张海报怎么做出来、谁审、谁点头、怎么改版、怎么留痕</td></tr>
 </table>
 <p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">表 2：Nano Banana 3 与海报大师逐项对照。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/google-official-mask-edit.png" alt="遮罩编辑示例：手提包" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 3：谷歌官方示例——同一个遮罩，两种改法：黑色手提包只改了提带部分，包身其余像素几乎不动。图片来源：Google Cloud 官方博客。</p>
 <p>模型强在"变"，工作台强在"管"。模型一次能变一张图，变完就完了；工作台要管的是一张海报从需求到交付的全过程：改了哪一版、谁点头了、哪里漂移了、哪条技能没过闸。这些事不在模型的能力范围里，也不在它的产品形态里。</p>
 <p>最关键的一句是：模型拆出的层是 PNG，是像素；工作台的层是结构，是记录。一张 PNG 能被改，但改完没有记录；工作台的每一次改，都有操作、有时间、有理由，能回滚、能审计。改图和交活，是两件事。</p>
+
+<p style="margin: 0 0 16px;"><img src="assets/infographic-layers-vs-workbench.png" alt="信息图：模型和工作台不在同一层" style="width: 100%; display: block;"></p>
+<p style="font-size:14px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">图 4：模型和工作台不在同一层——模型强在“变”，工作台强在“管”。信息图：本文制作。</p>
 <h2 style="font-size:19px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">六、两个说法要打折</h2>
 <p>第一个说法："价格与 2.1 持平"。存疑。谷歌官方通稿没公布单价，这个说法来自二手报道。做预算之前，先查 Gemini API 定价页。</p>
 <p>第二个说法："分层"本身容易误导。拆出的是 PNG 图层，里面的文字还不能当文字改。"分层"的意思是"图被切成了几张透明的 PNG"，不是"文字变成了可编辑的文本"。想真改文字，只有走 SVG 那条路：API 导出带文字的 SVG，文字还是文字，才能改字体、改文案。分层不等于能改字，这句话值得钉在墙上。</p>

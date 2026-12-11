@@ -5,7 +5,7 @@ source: https://github.com/zhanglunet/general-poster-workbench
 version: "1.0"
 version_date: "2026-12-11"
 status: draft_created_unpublished
-status_note: 草稿已建，未发布。
+status_note: 草稿已建，未发布。2026-12-11 补图：加 3 张谷歌官方示例图与 1 张信息图。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
@@ -25,11 +25,11 @@ cover:
 optional_covers: []
 infographic:
   svg: ""
-  png: ""
-  png_width: 0
-  png_height: 0
-  source: ""
+  png: "assets/infographic-layers-vs-workbench.png"
+  png_width: 2048
+  png_height: 1152
+  source: "本文制作"
   credit: ""
 integrity:
-  markdown_sha256: b71c62641599106f02826c8026cbeae956e3c70f4d00f6e700c68e08966809db
-  html_sha256: 43b14e5529e421e24ac02703c98a8d53d15d8d48f0cd904780b524e39249158e
+  markdown_sha256: 5a31b954db1c2653a75fe14df40a21374da739a6e59cc7f1e2ca019475566944
+  html_sha256: afbbe9fbcff374d17f0f9d2a0ef24e6d70b22261d0ea892c90c51c420c89bfb3
