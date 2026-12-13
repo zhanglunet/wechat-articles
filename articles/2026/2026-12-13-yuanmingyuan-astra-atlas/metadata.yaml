@@ -1,0 +1,35 @@
+slug: 2026-12-13-yuanmingyuan-astra-atlas
+title: 用 AI 复原圆明园，曲桥该不该留？从一部短片看 406 条 GPT-6.3 范例
+author: 张路
+source: https://astra-atlas-zhanglunet.pages.dev/
+version: "1.0"
+version_date: "2026-12-13"
+status: drafting
+status_note: 草稿撰写中，未发布。原稿见 gpt-6-3-playground 仓 articles/wechat/astra-atlas.md，配图 8 张，封面为第三版渲染图。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。文中两张图片按 CC BY-SA 3.0 分享，图注已注明来源与许可。
+structure:
+  chapters: 9
+  cases: 0
+  tables: 0
+  table_data_rows: []
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: render
+  path: assets/06-cover.jpg
+  width: 1536
+  height: 653
+optional_covers: []
+infographic:
+  svg: ""
+  png: ""
+  png_width: 0
+  png_height: 0
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: 7df08b5239e08cbb02ac1bd38cb738774d4acc51c5e1573e59cdccfb8eefec7f
+  html_sha256: 5bc718c6e45ef432da2d20723de959032f2842fb4b9d5bd98fdfb67a6f164fd9
