@@ -6,78 +6,78 @@
 <title>会看视频、能跑长程：GPT-6.3 复原圆明园短片实录</title>
 </head>
 <body style="margin:0;padding:0;background:#ffffff;">
-<section style="font-size:15px;line-height:1.8;">
+<section style="font-size:14px;line-height:1.8;">
 <div style="max-width:640px;margin:0 auto;padding:24px 20px 40px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#2b2b2b;text-align:justify;letter-spacing:0.01em;">
 <h1 style="font-size:22px;line-height:1.45;margin:28px 0 10px;color:#1a1a1a;letter-spacing:0.01em;">会看视频、能跑长程：GPT-6.3 复原圆明园短片实录</h1>
-<p style="font-size:12px;color:#999999;margin:6px 0 22px;padding-bottom:16px;border-bottom:1px solid #eeeeee;letter-spacing:0.04em;">来源：https://astra-atlas-zhanglunet.pages.dev/</p>
+<p style="font-size:11px;color:#999999;margin:6px 0 22px;padding-bottom:16px;border-bottom:1px solid #eeeeee;letter-spacing:0.04em;">来源：https://astra-atlas-zhanglunet.pages.dev/</p>
 <p>过去用 AI 做事，多半是一问一答：问一句，它答一句；画一张，它交一张。GPT-6.3 Astra 不太一样。它更擅长接下一件需要很多步的事，自己规划顺序，连续调用工具，盯着中间结果检查，发现不对就改，长时间自主往前推进。这类活，我叫它长程任务。</p>
 <p>它还有一双眼睛：能看视频，也能听声音。长程任务里，这双眼睛不只是用来欣赏成品，更是用来检查自己刚做出来的东西——画面穿帮了没有，倒影对不对，声音和动作对不对得上。</p>
 <p>这篇文章，就是我把一件长程任务交给它的一次实录：把圆明园的“上下天光”复原出来，先拍成一部 97 秒短片，再在云端用 Blender 把同一段镜头拍三遍。查史料、定年代、写脚本搭楼、试拍、改错、配声、核验，一步接一步。后面还会说说，为什么这种干法省 token，以及我收的 406 条 GPT-6.3 范例该从哪里看起。</p>
-<h2 style="font-size:18px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">第一步先定年代：曲桥该不该留</h2>
+<h2 style="font-size:17px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">第一步先定年代：曲桥该不该留</h2>
 <p>短片叫《圆明园 · 后湖的石阶》。短片剪到一半，最让我犹豫的，是画面里两座漂亮的水亭和通往它们的曲桥。</p>
 <p>要不要留下它们？答案取决于你想回到哪一年。</p>
 <p>长程任务的第一步不是动手画，而是把依据查清。为弄清这个问题，它翻了古画，也找了遗址照片。</p>
 <p>2013 年春天，摄影者站在圆明园后湖边，拍下了对岸伸向水面的几级石阶。这里曾是圆明园四十景之一的“上下天光”。</p>
 <p style="margin:0 0 16px;"><img src="assets/01-2013.jpg" alt="后湖北岸的上下天光遗址与临水石阶" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">上下天光遗址，颐园新居摄于 2013 年 3 月 18 日。<a href="https://commons.wikimedia.org/wiki/File:上下天光遗址_20130318.JPG" style="color:#2e8b57;text-decoration:none;">照片来源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" style="color:#2e8b57;text-decoration:none;">CC BY-SA 3.0</a></p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">上下天光遗址，颐园新居摄于 2013 年 3 月 18 日。<a href="https://commons.wikimedia.org/wiki/File:上下天光遗址_20130318.JPG" style="color:#2e8b57;text-decoration:none;">照片来源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" style="color:#2e8b57;text-decoration:none;">CC BY-SA 3.0</a></p>
 <p>再把时间往前拨 269 年。翻开乾隆九年（1744 年）的《圆明园四十景图咏》，第八幅画的就是这里。顺着二层楼向两边看，曲桥在湖面上折了几道弯，尽头各有一座水亭。</p>
 <p style="margin:0 0 16px;"><img src="assets/02-08.jpg" alt="清代《圆明园四十景图咏》第八景上下天光" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">《上下天光》，清代唐岱、沈源绘。<a href="https://commons.wikimedia.org/wiki/File:Island_of_Heavenly_Light.jpg" style="color:#2e8b57;text-decoration:none;">数字图来源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" style="color:#2e8b57;text-decoration:none;">CC BY-SA 3.0</a></p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">《上下天光》，清代唐岱、沈源绘。<a href="https://commons.wikimedia.org/wiki/File:Island_of_Heavenly_Light.jpg" style="color:#2e8b57;text-decoration:none;">数字图来源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" style="color:#2e8b57;text-decoration:none;">CC BY-SA 3.0</a></p>
 <p>我请 AI 把视角降到对岸，想看看站在湖边平视这座楼，会看到怎样的景象。你可以对照两张图，找找桥在哪儿转弯，亭子离岸有多远。</p>
 <p style="margin:0 0 16px;"><img src="assets/03-lake.png" alt="依据乾隆九年画册推想的上下天光，临水楼阁两侧伸出曲桥" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">依据古画与遗址照片生成的 AI 复原图。建筑比例、栏杆样式和植被含有推想，图片按 CC BY-SA 3.0 分享。</p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">依据古画与遗址照片生成的 AI 复原图。建筑比例、栏杆样式和植被含有推想，图片按 CC BY-SA 3.0 分享。</p>
 <p>我原以为，有了这幅古画，就能知道 1860 年焚园前夕的湖面是什么样子。可它一查改建记录，才发现中间隔着一次大变化。</p>
 <p>据<a href="https://shuge.org/ebook/yuanming-yuan-si-shi-jing/" style="color:#2e8b57;text-decoration:none;">书格整理的《圆明园四十景图咏》</a>，道光七年（1827 年），上下天光改建时拆去了曲桥和水亭。这条记载还需要工程原档印证，已经足以提醒我，不能把乾隆年间的景色直接搬到咸丰年间。</p>
 <p><strong style="color:#111111;">最后我决定留下曲桥，让它在画面上写明依据的年代。</strong> 至于今天岸边这几级石阶究竟建于何时，我还没找到确切答案。</p>
 <p><a href="https://github.com/zhanglunet/gpt-6-3-playground/tree/main/video/005-yuanmingyuan" style="color:#2e8b57;text-decoration:none;">观看《圆明园 · 后湖的石阶》及制作记录</a> · <a href="https://github.com/zhanglunet/gpt-6-3-playground/blob/main/video/005-yuanmingyuan/ATLAS.md" style="color:#2e8b57;text-decoration:none;">翻阅四十景图录</a></p>
-<h2 style="font-size:18px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">同一段镜头拍三遍：长程任务长什么样</h2>
+<h2 style="font-size:17px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">同一段镜头拍三遍：长程任务长什么样</h2>
 <p>短片用的是三幅 AI 静帧，配合古画、照片、地图和镜头推拉。拍完之后，我想再往前走一步：把那张《上下天光》拆开来做。楼、亭子、栏杆和台阶各自有了位置，让摄影机真的从湖面上走过去。</p>
 <p>于是我把任务交给 Astra：请它在云端写 Python 脚本，在 Blender 里搭出这座楼，让摄影机从湖面右侧慢慢靠向主楼，拍 10 秒。接下来三遍，就是长程任务的典型样子——写脚本、试拍、看画面、找问题、改脚本，再拍。每一遍的毛病，都是先被“看”出来的。</p>
 <p><strong style="color:#111111;">第一遍，屋顶穿帮了。</strong> 镜头推近，白栏杆底下竟然钻出了一排瓦。</p>
 <p style="margin:0 0 16px;"><img src="assets/04-v1-end.png" alt="第一次试拍，底层屋檐穿过二层露台" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">第一轮试拍。看二层白栏下沿，两头翘起的黑色屋檐挡住了露台。</p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">第一轮试拍。看二层白栏下沿，两头翘起的黑色屋檐挡住了露台。</p>
 <p>原来，建楼的程序每搭完一层，就自动盖上一个屋顶。可古画里的楼下层宽、上层窄，空出来的一圈正好让人走到栏杆边。它把下层多出来的屋顶拿掉，又沿着桥从头检查了一遍，把拐弯处没接上的几截栏杆补齐。</p>
 <p><a href="https://github.com/zhanglunet/gpt-6-3-playground/raw/refs/heads/main/video/006-shangxia/release/lake.mp4" style="color:#2e8b57;text-decoration:none;">观看 10 秒样片《上下天光》</a> · <a href="https://github.com/zhanglunet/gpt-6-3-playground/tree/main/video/006-shangxia" style="color:#2e8b57;text-decoration:none;">查看工程与试拍记录</a></p>
 <p>第一版 10 秒，240 帧，在云端用 4 核 CPU 渲染了约 4 分 54 秒。这时的树还是一团团的色块。</p>
 <p><strong style="color:#111111;">第二遍，问题出在水里。</strong> 它把一团团树冠拆成枝条和叶簇，给檐下加了斜撑，还想让远处的山淡一点。试拍出来，画面左边的长亭快看不见了，水里的红栏杆却还清清楚楚。</p>
 <p style="margin:0 0 16px;"><img src="assets/05-trial.png" alt="试拍画面，左侧水亭颜色很淡，倒影却很鲜艳" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">看左边那座长亭。水面上下，像是两种天气。</p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">看左边那座长亭。水面上下，像是两种天气。</p>
 <p>问题出在计算距离的方式。它的做法，是让镜头里的景物离得越远，颜色越淡。可一到水面，程序就从反射点开始重新算距离。这样一来，水里的亭子就比真正的亭子“近”了许多。</p>
 <p>后来它改用景物在岸上的位置来决定雾色。水上水下，同一根柱子用同一份距离。再加上水面本身的颜色和波纹，倒影终于和楼阁处在同一片暮色里。</p>
 <p><a href="https://github.com/zhanglunet/gpt-6-3-playground/raw/refs/heads/main/video/006-shangxia/v2/release/lake.mp4" style="color:#2e8b57;text-decoration:none;">观看第二版 10 秒宽幅漫游</a> · <a href="https://github.com/zhanglunet/gpt-6-3-playground/tree/main/video/006-shangxia/v2" style="color:#2e8b57;text-decoration:none;">查看第二版建模记录</a></p>
 <p><strong style="color:#111111;">第三遍，终于能看清屋顶的瓦了。</strong> 再翻那幅古画，它注意到楼前的平台上有几个小点，看着像花盆。顺着右边的曲桥走，穿过小亭，岸边还藏着一间小屋。镜头如果再靠近一点，会看到什么？</p>
 <p style="margin:0 0 16px;"><img src="assets/06-cover.jpg" alt="第三版的湖面、曲桥和二层楼" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">第三版的云端渲染。平台上摆了四盆绿植，花盆的样式和数量是根据画意补的。</p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">第三版的云端渲染。平台上摆了四盆绿植，花盆的样式和数量是根据画意补的。</p>
 <p>这次，我让 AI 在 Blender 里把瓦一行行铺上去。两行凹瓦的接缝上再压一道筒瓦。太阳从侧面照过来，每道瓦垄都有了深浅。楼左边的垂柳也动了。靠近树干的地方摆动很小，风吹过时，最先看得出动静的是细长的柳梢。</p>
 <p>屋顶做好了，桥上却多出几根黑柱子。</p>
 <p style="margin:0 0 16px;"><img src="assets/07-0240.png" alt="第二轮试拍中，红栏杆的几根立柱发黑" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">从石阶沿红栏杆往两边看，转弯的地方有几根柱子几乎是黑的。</p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">从石阶沿红栏杆往两边看，转弯的地方有几根柱子几乎是黑的。</p>
 <p>程序一段一段造桥，每段开头立一根柱子，收尾再立一根。单看每一段都对。可上一段的终点，正好也是下一段的起点。两根一模一样的柱子叠在了一起。让相邻两段共用一根柱子，黑斑就消失了。</p>
 <p>为了看清这三次究竟改了什么，它把摄影机放回同一个地方，统一用 27 毫米焦距又拍了一组静帧。</p>
 <p style="margin:0 0 16px;"><img src="assets/08-three.jpg" alt="同一机位的三版上下天光" style="width:100%;display:block;"></p>
-<p style="font-size:13px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">先看右边亭子的檐角，再看楼左边的柳树，最后看湖里的倒影。</p>
+<p style="font-size:12px;color:#999999;text-align:center;margin:6px 0 24px;letter-spacing:0.03em;">先看右边亭子的檐角，再看楼左边的柳树，最后看湖里的倒影。</p>
 <p><a href="https://github.com/zhanglunet/gpt-6-3-playground/raw/refs/heads/main/video/006-shangxia/v3/release/lake.mp4" style="color:#2e8b57;text-decoration:none;">看第三版 10 秒漫游</a> · <a href="https://github.com/zhanglunet/gpt-6-3-playground/raw/refs/heads/main/video/006-shangxia/v3/release/compare.mp4" style="color:#2e8b57;text-decoration:none;">上下同步播放第二、三版</a> · <a href="assets/v3-compare.html" style="color:#2e8b57;text-decoration:none;">下载可拖动的静帧对照页</a></p>
 <p>第二、三版正片的摄影机走同一条路线，每一帧的角度和焦距也相同。第三版把画面提高到 1920 × 816，用光线追踪计算树影和水里的反射。仍用 4 核 CPU，把 240 帧各自的渲染时间加起来，约为 <strong style="color:#111111;">9 小时 49 分钟</strong>。其中有几帧和其他试拍同时在跑，建模、试拍和剪辑的时间另算。</p>
 <p>第一版，它给下水的台阶做了九级；第三版，又改成七级。<strong style="color:#111111;">模型里一级都能数清，史料却还没告诉我究竟有几级。</strong></p>
 <p><a href="https://github.com/zhanglunet/gpt-6-3-playground/tree/main/video/006-shangxia/v3" style="color:#2e8b57;text-decoration:none;">打开第三版 Blender 工程和试拍记录</a></p>
-<h2 style="font-size:18px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">为什么这种干法省 token</h2>
+<h2 style="font-size:17px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">为什么这种干法省 token</h2>
 <p>拍到第三遍，我算了一笔账：这件事里，模型真正“动脑”的时间其实不多。省 token 的地方，恰恰在这里。</p>
 <p><strong style="color:#111111;">模型写的是代码，不是画面。</strong> 搭楼、铺瓦、造地形、种树、调材质、做湖水，一共六个脚本。脚本写好之后，240 帧画面由云端 4 核 CPU 一帧帧渲染出来，分帧用时加起来约 9 小时 49 分钟——这段时间花的是 CPU，不是 token。如果换成让生成模型逐帧出图，240 帧就是 240 次生成，改一处，全片重来。长程任务把“生成”换成了“写程序”：程序写一次，渲染多少遍都不再花 token。</p>
 <p><strong style="color:#111111;">检查只看关键帧。</strong> 第一版试拍只看第 1、60、120、240 帧，第三版四轮试拍一共十张试帧。屋顶穿帮、倒影过艳、柱子发黑，都是看几张静帧发现的。模型看的是几张图，不是把整段视频反复生成、反复观看。</p>
 <p><strong style="color:#111111;">脚本和资产一路复用。</strong> 第二版从第一版的脚本起步，沿用相机位置和配乐；第三版从第二版的 240 个镜头位置出发，连前两版十三个拨弦起音都保留下来。声音全部由脚本合成，没有外部采样。每往前走一遍，都是在上一遍的基础上改，不是从头再来。</p>
 <p><strong style="color:#111111;">断了能续，改了能复现。</strong> 第三版正式渲染在第 100 帧中断，校验完已有的 101 张图，从第 100 帧接着拍，不重跑前面 99 帧。随机种子固定为 1744，逐帧机位表和文件哈希都留了档。改一处只重跑受影响的部分，结果可复现，不用反复抽卡碰运气。</p>
 <p>说到底，长程任务省 token，不是因为它想得少，而是因为它把力气花在刀刃上：规划、写代码、看结果、改错误。重复的、机械的、耗时的活，交给脚本和 CPU。</p>
-<h2 style="font-size:18px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">在范例库里搜“圆明园”，能看到两种拍法</h2>
+<h2 style="font-size:17px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">在范例库里搜“圆明园”，能看到两种拍法</h2>
 <p>做完短片，我也想看看别人怎么用 AI 处理这类题材。于是我把自己的实验、官方演示和社区作品收进了一个范例库，方便搜索、播放和追溯出处。</p>
 <p><strong style="color:#111111;"><a href="https://astra-atlas-zhanglunet.pages.dev/" style="color:#2e8b57;text-decoration:none;">Astra Atlas · GPT-6.3 范例库</a></strong></p>
 <p>搜索“圆明园”，可以把我的短片和<a href="https://x.com/shenfanlaogou/status/2131538187952771177" style="color:#2e8b57;text-decoration:none;">社区作者 @shenfanlaogou 的 Blender 作品</a>放在一起看。</p>
 <p>看 Blender 那条时，留意镜头往前走，近处的树怎样一点点遮住远处的屋檐。这是三维场景很有意思的地方，换个位置，眼前的景物关系就变了。</p>
 <p>我的短片用了三幅 AI 静帧，配合古画、照片、地图和镜头推拉。可以直接拖到 <strong style="color:#111111;">第 64 秒</strong>，看伊兰泰笔下的谐奇趣南面，再看奥尔末拍下的废墟。试着在两幅画面里找同一扇拱门。你能认出多少原来的轮廓？</p>
-<h2 style="font-size:18px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">406 条范例：能力的广度</h2>
+<h2 style="font-size:17px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">406 条范例：能力的广度</h2>
 <p>圆明园只是一个例子。截至 2026 年 12 月 12 日，网站收录了 <strong style="color:#111111;">406 条范例，其中 391 条有视频播放入口</strong>，另有 41 份文档、评测和制作资料。</p>
 <p>想看短片，点“只看视频”，再点封面。想看网站里的五部自制短片，打开“全部来源”，选“本站实验”。上面这组三维试拍另存放在 GitHub 仓库里。想研究别人怎么做，点进详情找项目仓库、作者原帖或制作方法。遇到喜欢的作品，点书签就能收藏。收藏保存在当前浏览器里，换设备前可以导出 CSV。</p>
 <p>这 406 条里，有 7 条官方演示、13 条作者项目、5 条本站实验，另外 381 条来自 <a href="https://github.com/flowith-ai/awesome-gpt-6-3-astra" style="color:#2e8b57;text-decoration:none;">Flowith 的开放社区索引</a>。社区部分按帖子计数，同一件作品可能出现多次。我没有逐一复现，也无法独立核实每条作品使用的模型版本。部分外部视频需要登录原平台，或者会受网络环境影响。</p>
-<h2 style="font-size:18px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">视频理解的另外两道题：网球和硬币</h2>
+<h2 style="font-size:17px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">视频理解的另外两道题：网球和硬币</h2>
 <p>长程任务里，视频理解是检查产出的眼睛。单看这双眼睛本身，也值得试两道题。回到范例库，换个玩法：刚才我们一直盯着画面，接下来的两道题，得把声音也打开。</p>
 <p><strong style="color:#111111;">搜“网球”，听一听球拍碰到球的瞬间。</strong> <a href="https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/" style="color:#2e8b57;text-decoration:none;">OpenAI 的官方演示</a>用了一段 AI 生成的网球对拉视频。镜头固定在发球者身后。只看这个角度，很难说准球从多高的地方过网，又落在了哪条线附近。</p>
 <p>试着关掉声音看一遍，再开声音重播。你会发现，哪怕眼睛跟丢了球，耳朵往往还知道下一拍是什么时候打出去的。</p>
@@ -88,7 +88,7 @@
 <p>你可以先给自己出三道题。</p>
 <ul style="margin:0 0 16px;padding-left:22px;"><li style="margin:0 0 8px;">闭上眼睛听，能认出硬币最初在哪个杯子里吗？</li><li style="margin:0 0 8px;">静音再看，能从头到尾跟住同一个杯子吗？</li><li style="margin:0 0 8px;">声音和画面一起开，最后选哪个？</li></ul>
 <p>如果答错了，试着指出自己是在哪一次交换时跟丢的。拿同样的问题问 AI，也让它给出时间点。这样，双方都可以把视频拖回那一秒，看看究竟发生了什么。</p>
-<h2 style="font-size:18px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">还有一幅画，我想等一等</h2>
+<h2 style="font-size:17px;line-height:1.6;margin:36px 0 12px;padding-left:12px;border-left:4px solid #2e8b57;color:#1a1a1a;letter-spacing:0.02em;">还有一幅画，我想等一等</h2>
 <p>我还想把镜头固定在后湖对岸，连续放三幅不同年代的画面。第一幅是 1744 年画里的楼阁和曲桥，第二幅尝试表现改建后的湖岸，第三幅回到 2013 年照片里的石阶。</p>
 <p>现在最缺的是中间那一幅。知道桥拆了，还得弄清楼改成了什么样，岸线又变了多少。要是你见过道光年间上下天光的图样，欢迎在留言区告诉我出处。</p>
 <p>如果让你从圆明园四十景里挑一景，站到画里去看一眼，你会选哪里？</p>

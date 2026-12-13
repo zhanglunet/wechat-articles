@@ -5,7 +5,7 @@ source: https://astra-atlas-zhanglunet.pages.dev/
 version: "1.0"
 version_date: "2026-12-13"
 status: draft_created_unpublished
-status_note: 草稿已建，未发布。2026-12-13 按用户要求改主线：突出 GPT-6.3 Astra 长程任务能力与 token 节省，圆明园复原为实证；视频嵌入改用编辑器格式（data-src + data-cover）。同日再修：执行类第一人称改归 AI（作者只保留下任务、定标准、做判断）；文末牛津/长沙西园北里/耒阳附小三个视频案例按用户要求删除，素材保留在素材库。原稿见 gpt-6-3-playground 仓 articles/wechat/astra-atlas.md，配图 8 张，封面为第三版渲染图。
+status_note: 草稿已建，未发布。2026-12-13 按用户要求改主线：突出 GPT-6.3 Astra 长程任务能力与 token 节省，圆明园复原为实证；视频嵌入改用编辑器格式（data-src + data-cover）。同日再修：执行类第一人称改归 AI（作者只保留下任务、定标准、做判断）；文末牛津/长沙西园北里/耒阳附小三个视频案例按用户要求删除，素材保留在素材库。同日晚字号再小一号（只改本篇）：正文 14px、h2 17px、图注 12px、来源 11px。原稿见 gpt-6-3-playground 仓 articles/wechat/astra-atlas.md，配图 8 张，封面为第三版渲染图。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。文中两张图片按 CC BY-SA 3.0 分享，图注已注明来源与许可。
 structure:
@@ -32,4 +32,4 @@ infographic:
   credit: ""
 integrity:
   markdown_sha256: 50aa42f52dec0cc31f5077f5b706ea0fbf2a5bd41a4794c7223f450187486b18
-  html_sha256: 5db83ad91069073f96abca32530c4f63723c2826694fdcc68abdc2f159ac618a
+  html_sha256: 2536effe39775f783a038624cb1aea266d9ffc179b5b3fb66628cabdb276529a
