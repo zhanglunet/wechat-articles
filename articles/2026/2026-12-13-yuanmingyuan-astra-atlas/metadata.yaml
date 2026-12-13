@@ -1,5 +1,5 @@
 slug: 2026-12-13-yuanmingyuan-astra-atlas
-title: 用 AI 复原圆明园，曲桥该不该留？从一部短片看 406 条 GPT-6.3 范例
+title: 会看视频、能跑长程：GPT-6.3 复原圆明园短片实录
 author: 张路
 source: https://astra-atlas-zhanglunet.pages.dev/
 version: "1.0"
@@ -31,5 +31,5 @@ infographic:
   source: ""
   credit: ""
 integrity:
-  markdown_sha256: 7df08b5239e08cbb02ac1bd38cb738774d4acc51c5e1573e59cdccfb8eefec7f
-  html_sha256: 5bc718c6e45ef432da2d20723de959032f2842fb4b9d5bd98fdfb67a6f164fd9
+  markdown_sha256: 3cade30da2a26c6144cabe822eb57028d17fb7d636ad3d2eabbd2587cd645d40
+  html_sha256: 6dbd7ce3ee07ea9c8a057c6473cd326929a7a99f200a3237b3ae1d14540704c0

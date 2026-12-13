@@ -1,4 +1,4 @@
-# 用 AI 复原圆明园，曲桥该不该留？从一部短片看 406 条 GPT-6.3 范例
+# 会看视频、能跑长程：GPT-6.3 复原圆明园短片实录
 
 来源：https://astra-atlas-zhanglunet.pages.dev/
 
