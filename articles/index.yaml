@@ -39,3 +39,12 @@ articles:
     version_date: "2026-12-09"
     first_published: "2026-12-09"
     status: published
+  - slug: 2026-12-16-force-day1
+    year: 2026
+    path: 2026/2026-12-16-force-day1
+    title: 没有旗舰大模型，火山大会 Day 1 卖的是整条流水线
+    author: 张路
+    source: https://www.volcengine.com/event/force-2612
+    version: "1.0"
+    version_date: "2026-12-16"
+    status: drafting
