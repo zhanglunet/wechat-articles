@@ -5,7 +5,7 @@ source: https://www.volcengine.com/event/force-2612
 version: "1.0"
 version_date: "2026-12-16"
 status: draft_created_unpublished
-status_note: FORCE 原动力大会 Day 1 文章加评论总结，三天每天一篇之第一篇。素材来自线上直播、官方发布汇总与公开议程，未在现场；数字为厂商口径。下午分论坛今晚约 19:00 有回放转写，可据文字稿补一轮。标题已选定《日均 400 万亿 Token 之后，字节开始卖 Agent 的工位》，封面已定，草稿已建未发布；今晚回放转写后补一轮分论坛细节，用 draft/update 原位更新。
+status_note: FORCE 原动力大会 Day 1 文章加评论总结，三天每天一篇之第一篇。素材来自线上直播、官方发布汇总与公开议程，未在现场；数字为厂商口径。标题已选定《日均 400 万亿 Token 之后，字节开始卖 Agent 的工位》，封面已定，草稿已建未发布。2026-12-16 晚已补「算力账」角度（梁汝波辟谣 Seedance 占推理 Token 1.4%、30 美元淘汰芯片；钛媒体深稿 GPU IaaS 停新增、MaaS 中间阶段、Seedance 海外收入过半），评论增至四条信号，信息图同步四条，草稿已 draft/update 原位更新。回放逐字稿仍在转写中，分论坛细节待逐字稿出来再决定是否二补。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
@@ -31,5 +31,5 @@ infographic:
   source: 本文自制
   credit: 张路
 integrity:
-  markdown_sha256: 85c6e2a215b2bbfe647312181c856edf3ea52e5646187674d2fc7d67fa4c67e2
-  html_sha256: 6b432a26f95b30a8a380899bd9e956c5a11363c33376319fd254f7d1aca00872
+  markdown_sha256: 1a47ef9cc1940d39d29b6537e3d75f45c46d3075972fb7829af014786a1c284a
+  html_sha256: d3da296e9a63c36396b1c15033000151eac82c427852ca8d0be03f3132908e74
