@@ -39,3 +39,12 @@ articles:
     version_date: "2026-12-09"
     first_published: "2026-12-09"
     status: published
+  - slug: 2026-12-13-yuanmingyuan-astra-atlas
+    year: 2026
+    path: 2026/2026-12-13-yuanmingyuan-astra-atlas
+    title: 会看视频、能跑长程：GPT-6.3 复原圆明园短片实录
+    author: 张路
+    source: https://astra-atlas-zhanglunet.pages.dev/
+    version: "1.0"
+    version_date: "2026-12-13"
+    status: draft_created_unpublished
