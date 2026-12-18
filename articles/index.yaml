@@ -39,3 +39,12 @@ articles:
     version_date: "2026-12-09"
     first_published: "2026-12-09"
     status: published
+  - slug: 2026-12-17-force-aesthetic-midwife
+    year: 2026
+    path: 2026/2026-12-17-force-aesthetic-midwife
+    title: 全场都在教 Agent 给答案，只有他教 Agent 提问题
+    author: 张路
+    source: https://www.volcengine.com/event/force-2612
+    version: "1.0"
+    version_date: "2026-12-17"
+    status: draft_created_unpublished

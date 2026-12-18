@@ -1,0 +1,35 @@
+slug: 2026-12-17-force-aesthetic-midwife
+title: 全场都在教 Agent 给答案，只有他教 Agent 提问题
+author: 张路
+source: https://www.volcengine.com/event/force-2612
+version: "1.0"
+version_date: "2026-12-17"
+status: draft_created_unpublished
+status_note: FORCE 大会小角度个人观察短篇，审美助产。素材来自 Day 1 混合云论坛回放逐字稿（本地语音转写，非官方字幕），未在现场。微信草稿已建未发布，待用户预览发布。讲者已核实为南开大学陶锋教授（据回放主持人介绍的头衔与南开大学官方页面核实；逐字稿 ASR 误作陶峰，官网议程表所列周臻与实际讲者有出入），待核点解除。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 2
+  cases: 0
+  tables: 0
+  table_data_rows: []
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: aesthetic-midwife
+  path: assets/cover-force-aesthetic.jpg
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: ""
+  png_width: 0
+  png_height: 0
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: 90ba97874ddbba8b14d20a5459e21bc0703c56dd87ea56c91ef4845f263adb5c
+  html_sha256: 4d926b71ddb07f63fa00278889031c84d50b7e10e3445ce03fbd3f0dbe7e8f26
