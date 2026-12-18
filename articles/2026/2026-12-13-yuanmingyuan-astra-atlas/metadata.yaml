@@ -5,7 +5,7 @@ source: https://astra-atlas-zhanglunet.pages.dev/
 version: "1.0"
 version_date: "2026-12-13"
 status: draft_created_unpublished
-status_note: 草稿已建，未发布。2026-12-13 按用户要求改主线：突出 GPT-6.3 Astra 长程任务能力与 token 节省，圆明园复原为实证；视频嵌入改用编辑器格式（data-src + data-cover）。同日再修：执行类第一人称改归 AI（作者只保留下任务、定标准、做判断）；文末牛津/长沙西园北里/耒阳附小三个视频案例按用户要求删除，素材保留在素材库。同日晚字号再小一号（只改本篇）：正文 14px、h2 17px、图注 12px、来源 11px。原稿见 gpt-6-3-playground 仓 articles/wechat/astra-atlas.md，配图 8 张，封面为第三版渲染图。
+status_note: 草稿已建，未发布。2026-12-13 按用户要求改主线：突出 GPT-6.3 Astra 长程任务能力与 token 节省，圆明园复原为实证；视频嵌入改用编辑器格式（data-src + data-cover）。同日再修：执行类第一人称改归 AI（作者只保留下任务、定标准、做判断）；文末牛津/长沙西园北里/耒阳附小三个视频案例按用户要求删除，素材保留在素材库。同日晚字号再小一号（只改本篇）：正文 14px、h2 17px、图注 12px、来源 11px。原稿见 gpt-6-3-playground 仓 articles/wechat/astra-atlas.md，配图 8 张，封面为第三版渲染图。2026-12-18 按用户批准加开篇定位切割段（与卡兹克 24 小时/30 亿 token 奇观对照，对方数字标注自述）；范例数按范例库 data.json 实数核正为 408 条（393 条有视频、本站实验 7 条，截至 12-13）。三条视频仍为素材 iframe 占位，视频号卡片待用户在编辑器手动插入，插入前不要发布。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。文中两张图片按 CC BY-SA 3.0 分享，图注已注明来源与许可。
 structure:
@@ -31,5 +31,5 @@ infographic:
   source: ""
   credit: ""
 integrity:
-  markdown_sha256: 50aa42f52dec0cc31f5077f5b706ea0fbf2a5bd41a4794c7223f450187486b18
-  html_sha256: 2536effe39775f783a038624cb1aea266d9ffc179b5b3fb66628cabdb276529a
+  markdown_sha256: 1d0b3f859cab55a673cef093393efdbd9521145327884bf32b9d49df91663445
+  html_sha256: 5f1aa352249b822844aa1716f80856af1cb7d604dcf2a63c6fd1c6264cb72ccd
