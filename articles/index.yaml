@@ -39,3 +39,12 @@ articles:
     version_date: "2026-12-09"
     first_published: "2026-12-09"
     status: published
+  - slug: 2026-12-22-claude56-gpt-ada-tiered-access
+    year: 2026
+    path: 2026/2026-12-22-claude56-gpt-ada-tiered-access
+    title: 同一天，Claude 把模型放进免费版，OpenAI 把模型锁进邀请制
+    author: 张路
+    source: https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/
+    version: "1.0"
+    version_date: "2026-12-22"
+    status: draft_created_unpublished

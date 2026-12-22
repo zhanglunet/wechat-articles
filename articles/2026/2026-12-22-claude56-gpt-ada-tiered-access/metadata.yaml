@@ -1,0 +1,35 @@
+slug: 2026-12-22-claude56-gpt-ada-tiered-access
+title: 同一天，Claude 把模型放进免费版，OpenAI 把模型锁进邀请制
+author: 张路
+source: https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/
+version: "1.0"
+version_date: "2026-12-22"
+status: draft_created_unpublished
+status_note: SOTA 模型观察：Claude Opus/Sonnet 5.6 与 OpenAI Voyager/GPT-Ada 于 2026-12-21 同日发布，论前沿模型分层准入（公开/付费/申请审核/内部/禁止用途五层）与国产先卖后开源对照。模型能力、分数与价格均为厂商自述或报道口径，未经独立复现；Voyager 收费方式为报道口径；EIM1 为 OpenAI 初步报告。微信草稿已建未发布，待用户预览发布。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 6
+  cases: 0
+  tables: 1
+  table_data_rows: [5]
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: tiered-access-keys
+  path: assets/cover-claude56-gptada.jpg
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: assets/infographic-tiered-access.png
+  png_width: 1080
+  png_height: 1420
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: 02c8b4cfb8f58564db4617bb15c5c006dc103b7d0e9d5faaaa1fe8d055211ae0
+  html_sha256: 20d111e8802f1c6559e017ee1d8cfdbfdd413989a1d449732dbef4fba30d07a9
