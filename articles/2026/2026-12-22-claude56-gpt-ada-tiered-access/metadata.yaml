@@ -4,8 +4,8 @@ author: 张路
 source: https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/
 version: "1.0"
 version_date: "2026-12-22"
-status: drafting
-status_note: SOTA 模型观察：Claude Opus/Sonnet 5.6 与 OpenAI Voyager/GPT-Ada 于 2026-12-21 同日发布，论前沿模型分层准入（公开/付费/申请审核/内部/禁止用途五层）与国产先卖后开源对照。模型能力、分数与价格均为厂商自述或报道口径，未经独立复现；Voyager 收费方式为报道口径；EIM1 为 OpenAI 初步报告。草稿待建，用户预览后再定发布时间。
+status: draft_created_unpublished
+status_note: SOTA 模型观察：Claude Opus/Sonnet 5.6 与 OpenAI Voyager/GPT-Ada 于 2026-12-21 同日发布，论前沿模型分层准入（公开/付费/申请审核/内部/禁止用途五层）与国产先卖后开源对照。模型能力、分数与价格均为厂商自述或报道口径，未经独立复现；Voyager 收费方式为报道口径；EIM1 为 OpenAI 初步报告。微信草稿已建未发布，待用户预览发布。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
