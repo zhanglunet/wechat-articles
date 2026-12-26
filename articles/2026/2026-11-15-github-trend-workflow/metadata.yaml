@@ -3,7 +3,7 @@ title: 把 GitHub 趋势变成自己仓库的改进
 author: 张路
 source: https://trend.zhanglu.net/workflow
 version: "2.1"
-version_date: "2026-12-08"
+version_date: "2026-12-26"
 first_published: "2026-10-18"
 status: draft_created_unpublished
 status_note: 公众号草稿箱里已有一篇未发布草稿，尚未发布，也未群发。此文件不记录草稿标识、素材标识或公众号标识。
@@ -42,5 +42,5 @@ infographic:
   source: https://trend.zhanglu.net/brand/workflow-infographic.svg
   credit: 张路公开原件
 integrity:
-  markdown_sha256: 10abb8e0a0b4677af646322b8b9cbee0471d56c6cd7b39d107f5f6e1f0b38545
-  html_sha256: f6467171778e77d58947b3ea509a43e21e316b84f7b0043b8bca87929b2fd12e
+  markdown_sha256: 9349973658e5b1ec9efe43e8d2e921de9e9fcc044b0256d18ed09682f00dc4f7
+  html_sha256: 7899e09c4bd6ed926288f5b029fa5cdb257314d5603d02704b89aaa73f58e652

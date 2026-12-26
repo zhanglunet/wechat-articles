@@ -27,8 +27,8 @@ SLUG_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
 # Pins for the imported v2.1 article. Updating the prose means updating these.
 PINNED = {
     "2026-11-15-github-trend-workflow": {
-        "markdown_sha256": "10abb8e0a0b4677af646322b8b9cbee0471d56c6cd7b39d107f5f6e1f0b38545",
-        "html_sha256": "f6467171778e77d58947b3ea509a43e21e316b84f7b0043b8bca87929b2fd12e",
+        "markdown_sha256": "9349973658e5b1ec9efe43e8d2e921de9e9fcc044b0256d18ed09682f00dc4f7",
+        "html_sha256": "7899e09c4bd6ed926288f5b029fa5cdb257314d5603d02704b89aaa73f58e652",
         "chapters": 9,
         "cases": 5,
         "table_data_rows": [5, 7, 16],
@@ -44,14 +44,14 @@ PINNED = {
 
 MARKERS = (
     "default_pr_gate",
-    "PRD-597",
+    "PRD-600",
     "REVIEW_INCOMPLETE",
     "28 个核心仓库",
     "27 个持续演进仓",
     "115 个 PR",
     "2026-10-18",
     "2026-11-15",
-    "2026-12-08",
+    "2026-12-26",
     "mksglu/context-mode",
     "debpalash/VoiceStudio",
     "HKUDS/CLI-Anything",
