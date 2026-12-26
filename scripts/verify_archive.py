@@ -24,7 +24,7 @@ STATUSES = {
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SLUG_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
 
-# Pins for the imported v2 article. Updating the prose means updating these.
+# Pins for the imported v2.0 and v2.1 articles. Updating the prose means updating these.
 PINNED = {
     "2026-11-15-github-trend-workflow": {
         "markdown_sha256": "5e95d707ed08a5bd46c291b68ab9a61aeeb44400d6df0f5f24a70ce071a6f34f",
@@ -39,15 +39,28 @@ PINNED = {
             "assets/workflow-infographic.png": "dd424a504f45038afa4ef7f98edc2d26dc403c6476a2d1a13a20deaf1343a3fe",
             "assets/workflow-infographic.svg": "e67a17352a5713553bcdca8ce2b06af12d022444fab95140eb2aa58fe93fcde8",
         },
-    }
+        "markers": ("PRD-441", "24 个核心仓库", "23 个持续演进仓"),
+    },
+    "2026-12-26-github-trend-workflow": {
+        "markdown_sha256": "9349973658e5b1ec9efe43e8d2e921de9e9fcc044b0256d18ed09682f00dc4f7",
+        "html_sha256": "7899e09c4bd6ed926288f5b029fa5cdb257314d5603d02704b89aaa73f58e652",
+        "chapters": 9,
+        "cases": 5,
+        "table_data_rows": [5, 7, 16],
+        "files": {
+            "assets/cover-magazine-16x9.jpg": "7f9c8e6c081dfb2c5c9ac40fb52ef1760a6bfdd70090980bb65e6898f7ec7c17",
+            "assets/covers-optional/cover-option-dark-isometric-16x9.jpg": "8e94a0bdd152ade7ce45d2041a17e4030fc1cd837cf0507d60d208185a22d0d8",
+            "assets/covers-optional/cover-option-minimal-line-16x9.jpg": "c5fe1f51abd521e422bb9ac395845be34df965689448369d863da3aed18e3875",
+            "assets/workflow-infographic.png": "dd424a504f45038afa4ef7f98edc2d26dc403c6476a2d1a13a20deaf1343a3fe",
+            "assets/workflow-infographic.svg": "e67a17352a5713553bcdca8ce2b06af12d022444fab95140eb2aa58fe93fcde8",
+        },
+        "markers": ("PRD-600", "28 个核心仓库", "27 个持续演进仓", "2026-12-26"),
+    },
 }
 
 MARKERS = (
     "default_pr_gate",
-    "PRD-441",
     "REVIEW_INCOMPLETE",
-    "24 个核心仓库",
-    "23 个持续演进仓",
     "115 个 PR",
     "2026-10-18",
     "2026-11-15",
@@ -465,11 +478,11 @@ def check_article(entry: dict, errors: list[str]) -> None:
     pin = PINNED.get(slug)
     if pin:
         if sha256(markdown) != pin["markdown_sha256"] or sha256(html) != pin["html_sha256"]:
-            fail(errors, f"{slug} 与已导入的 v2 全文哈希不一致")
+            fail(errors, f"{slug} 与已导入的全文哈希不一致")
         if chapters != pin["chapters"] or cases != pin["cases"]:
-            fail(errors, f"{slug} 的章节或案例数量偏离 v2")
+            fail(errors, f"{slug} 的章节或案例数量偏离已导入版本")
         if expected_rows != pin["table_data_rows"]:
-            fail(errors, f"{slug} 的三张表行数偏离 v2：{expected_rows}")
+            fail(errors, f"{slug} 的三张表行数偏离已导入版本：{expected_rows}")
         for rel_file, digest in pin["files"].items():
             target = directory / rel_file
             if not target.is_file() or sha256(target) != digest:
@@ -484,7 +497,7 @@ def check_article(entry: dict, errors: list[str]) -> None:
             fail(errors, f"{slug} 的 HTML 未指向 assets 下的 PNG")
         if 'src="workflow-infographic.png"' in html_text:
             fail(errors, f"{slug} 的 HTML 仍使用同目录 PNG 相对路径")
-        for marker in MARKERS:
+        for marker in (*MARKERS, *pin["markers"]):
             if marker not in md_text:
                 fail(errors, f"{slug} 缺少审核稿标识：{marker}")
 

@@ -24,6 +24,8 @@
 
 正文有八章、五个案例、三张表。上图是这篇实际选用的杂志风封面。备选两张没有用于这篇草稿：[cover-option-dark-isometric-16x9.jpg](articles/2026/2026-11-15-github-trend-workflow/assets/covers-optional/cover-option-dark-isometric-16x9.jpg)（暗色等轴测）和 [cover-option-minimal-line-16x9.jpg](articles/2026/2026-11-15-github-trend-workflow/assets/covers-optional/cover-option-minimal-line-16x9.jpg)（极简线条），都在 `assets/covers-optional/`。
 
+修订版 v2.1（定稿日 2026-12-26，未进公众号草稿箱）另存一份：[article.md](articles/2026/2026-12-26-github-trend-workflow/article.md)、[article.html](articles/2026/2026-12-26-github-trend-workflow/article.html)、[metadata.yaml](articles/2026/2026-12-26-github-trend-workflow/metadata.yaml)。上面的 v2.0 原文保持不变。
+
 机器可读索引：[articles/index.yaml](articles/index.yaml)。
 
 ## 从审稿到草稿箱
