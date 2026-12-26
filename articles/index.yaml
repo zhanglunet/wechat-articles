@@ -9,6 +9,16 @@ articles:
     version_date: "2026-12-26"
     first_published: "2026-10-18"
     status: draft_created_unpublished
+  - slug: 2026-11-24-drama-bot-demo
+    year: 2026
+    path: 2026/2026-11-24-drama-bot-demo
+    title: 群里一句话，12 集短剧就开拍了
+    author: 张路
+    source: https://video.anp.pub/
+    version: "1.0"
+    version_date: "2026-11-24"
+    first_published: "2026-12-10"
+    status: published
   - slug: 2026-11-25-project-kb
     year: 2026
     path: 2026/2026-11-25-project-kb
@@ -18,4 +28,14 @@ articles:
     version: "1.0"
     version_date: "2026-11-25"
     first_published: "2026-12-08"
+    status: published
+  - slug: 2026-12-09-live-product-agentic-ai
+    year: 2026
+    path: 2026/2026-12-09-live-product-agentic-ai
+    title: 活产品：会自己长大的软件
+    author: 张路
+    source: https://github.com/zhanglunet/livepowers
+    version: "1.0"
+    version_date: "2026-12-09"
+    first_published: "2026-12-09"
     status: published
