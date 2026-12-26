@@ -1,0 +1,47 @@
+slug: 2026-12-26-github-trend-workflow
+title: 把 GitHub 趋势变成自己仓库的改进
+author: 张路
+source: https://trend.zhanglu.net/workflow
+version: "2.1"
+version_date: "2026-12-26"
+first_published: "2026-10-18"
+status: drafting
+status_note: v2.0 的修订版，只同步仓库与站点，没有进公众号草稿箱。
+supersedes: 2026-11-15-github-trend-workflow
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 9
+  cases: 5
+  tables: 3
+  table_data_rows: [5, 7, 16]
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: magazine
+  path: assets/cover-magazine-16x9.jpg
+  width: 1280
+  height: 720
+optional_covers:
+  - role: optional
+    style: dark-isometric
+    path: assets/covers-optional/cover-option-dark-isometric-16x9.jpg
+    width: 1280
+    height: 720
+  - role: optional
+    style: minimal-line
+    path: assets/covers-optional/cover-option-minimal-line-16x9.jpg
+    width: 1280
+    height: 720
+infographic:
+  svg: assets/workflow-infographic.svg
+  png: assets/workflow-infographic.png
+  png_width: 1720
+  png_height: 640
+  source: https://trend.zhanglu.net/brand/workflow-infographic.svg
+  credit: 张路公开原件
+integrity:
+  markdown_sha256: 9349973658e5b1ec9efe43e8d2e921de9e9fcc044b0256d18ed09682f00dc4f7
+  html_sha256: 7899e09c4bd6ed926288f5b029fa5cdb257314d5603d02704b89aaa73f58e652
