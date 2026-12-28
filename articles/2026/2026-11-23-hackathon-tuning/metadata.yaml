@@ -5,6 +5,7 @@ source: https://github.com/zhanglunet/hackathon-infra
 version: "1.0"
 version_date: "2026-11-23"
 first_published: "2026-11-24"
+wechat_url: https://mp.weixin.qq.com/s/xQCeqY_HFQ1kx_uZhI7bKA
 status: published
 status_note: 已发布（2026-11-24）。
 editor_source: markdown
