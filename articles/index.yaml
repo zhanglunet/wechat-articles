@@ -39,3 +39,12 @@ articles:
     version_date: "2026-12-09"
     first_published: "2026-12-09"
     status: published
+  - slug: 2026-12-30-ai-pcb-three-routes
+    year: 2026
+    path: 2026/2026-12-30-ai-pcb-three-routes
+    title: AI 开始画电路板了：三条路线，一颗同意键
+    author: 张路
+    source: https://silicotrail.com
+    version: "1.0"
+    version_date: "2026-12-30"
+    status: draft_created_unpublished
