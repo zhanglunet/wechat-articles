@@ -1,0 +1,37 @@
+slug: 2026-12-30-taptap-shou-zhu-gong-wei
+title: 地铁坐了一个半小时，我的游戏进了 TapTap 推荐流
+author: 张路
+source: https://play.taptap.com/g/tkx83t-hold-your-desk
+version: "1.0"
+version_date: "2026-12-30"
+status: published
+wechat_url: https://mp.weixin.qq.com/s/Z8za0s0Cu3JIs6vbV2M9Tw
+first_published: "2026-12-30"
+status_note: 记录 2026-12-28 晚地铁一个半小时内以手机短指令指挥 AI 创作《守住工位》、当天晚上上线 TapTap Play 进推荐流的过程；判断归作者、执行归 AI。平台数据为 12-30 页面实看（点赞 1、分享 1、评论 1、10+ 人玩过），收入分布为调研时媒体口径。2026-12-30 已发布：https://mp.weixin.qq.com/s/Z8za0s0Cu3JIs6vbV2M9Tw
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 5
+  cases: 0
+  tables: 1
+  table_data_rows: [6]
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: subway-game-recommendation
+  path: assets/cover.jpg
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: assets/infographic-timeline.png
+  png_width: 1080
+  png_height: 1350
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: 8f57d0b35b461c266a5b1d396b5a8433e2df1581b14467f9ecdad1b8c838a18d
+  html_sha256: 30e99112a30e7cadb1f6d86ab061f01285019b0e723dc75fa0dad1348210cf4d

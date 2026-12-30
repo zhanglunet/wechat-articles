@@ -39,3 +39,13 @@ articles:
     version_date: "2026-12-09"
     first_published: "2026-12-09"
     status: published
+  - slug: 2026-12-30-taptap-shou-zhu-gong-wei
+    year: 2026
+    path: 2026/2026-12-30-taptap-shou-zhu-gong-wei
+    title: 地铁坐了一个半小时，我的游戏进了 TapTap 推荐流
+    author: 张路
+    source: https://play.taptap.com/g/tkx83t-hold-your-desk
+    version: "1.0"
+    version_date: "2026-12-30"
+    first_published: "2026-12-30"
+    status: published
