@@ -39,3 +39,13 @@ articles:
     version_date: "2026-12-09"
     first_published: "2026-12-09"
     status: published
+
+  - slug: 2026-12-31-year-end-comic
+    year: 2026
+    path: 2026/2026-12-31-year-end-comic
+    title: 2026 年终漫画：我种了 120 个仓库，AI 长成了同事
+    author: 张路
+    source: https://zhanglu.net
+    version: "1.0"
+    version_date: "2026-12-31"
+    status: draft_created_unpublished
