@@ -4,8 +4,10 @@ author: 张路
 source: https://zhanglu.net
 version: "1.0"
 version_date: "2026-12-31"
-status: draft_created_unpublished
-status_note: 草稿已建未发布，media_id jMNC-xQcOQWkOQV7JXRpfSTSSxngl5dKiqthWrPBgYe7USrbuQyBMy09p2nhFtWg。120仓库/113今年新建/599待办/91星为2026-12-31盘点口径；7格漫画AI生成。assets图片待PAT写权限补推。
+status: published
+wechat_url: https://mp.weixin.qq.com/s/plU1dOuhjI9yp3S2sAAzRA
+first_published: "2026-12-31"
+status_note: 2026-12-31 19:03 已发布，media_id jMNC-xQcOQWkOQV7JXRpfSTSSxngl5dKiqthWrPBgYe7USrbuQyBMy09p2nhFtWg。120仓库/113今年新建/599待办/91星为2026-12-31盘点口径；7格漫画AI生成。assets图片待PAT写权限补推。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
