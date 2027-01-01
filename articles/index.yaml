@@ -8,7 +8,17 @@ articles:
     version: "2.0"
     version_date: "2026-11-15"
     first_published: "2026-10-18"
-    status: draft_created_unpublished
+    status: published
+  - slug: 2026-11-23-hackathon-tuning
+    year: 2026
+    path: 2026/2026-11-23-hackathon-tuning
+    title: 没有 GPU 的八轮调优
+    author: 张路
+    source: https://github.com/zhanglunet/hackathon-infra
+    version: "1.0"
+    version_date: "2026-11-23"
+    first_published: "2026-11-24"
+    status: published
   - slug: 2026-11-24-drama-bot-demo
     year: 2026
     path: 2026/2026-11-24-drama-bot-demo
