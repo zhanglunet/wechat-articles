@@ -50,3 +50,12 @@ articles:
     version_date: "2026-12-31"
     first_published: "2026-12-31"
     status: published
+  - slug: 2027-01-01-zero-token-boundary
+    year: 2027
+    path: articles/2027/2027-01-01-zero-token-boundary
+    title: 0 Token 运行的边界：算法可以写出来，判断不能
+    author: 张路
+    source: https://mp.weixin.qq.com/s/MUDEmDgVDyYkrhQZ51M0eQ
+    version: "1.0"
+    version_date: "2027-01-01"
+    status: draft_created_unpublished
