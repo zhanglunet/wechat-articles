@@ -61,3 +61,12 @@ articles:
     first_published: "2027-01-02"
     status: published
     wechat_url: https://mp.weixin.qq.com/s/nVWh-gyLhiw5E31_77-sEQ
+  - slug: 2027-01-02-public-development-banks
+    year: 2027
+    path: 2027/2027-01-02-public-development-banks
+    title: 谁在替国家花钱？556家机构、5万多条项目记录里的五个意外
+    author: 张路
+    source: https://pdb-dfi-database.pages.dev
+    version: "1.0"
+    version_date: "2027-01-02"
+    status: drafting

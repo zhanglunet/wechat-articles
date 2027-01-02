@@ -1,0 +1,35 @@
+slug: 2027-01-02-public-development-banks
+title: 谁在替国家花钱？556家机构、5万多条项目记录里的五个意外
+author: 张路
+source: https://pdb-dfi-database.pages.dev
+version: "1.0"
+version_date: "2027-01-02"
+status: drafting
+status_note: 2027-01-02 归档并排版，没有收到草稿已建的消息。正文取自作者文档，配图 3 张为文档原图；封面为归档时代做，原封面未取到。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 9
+  cases: 0
+  tables: 0
+  table_data_rows: []
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: bar-chart
+  path: assets/cover.jpg
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: assets/fig-01-top10.png
+  png_width: 1080
+  png_height: 1240
+  source: https://pdb-dfi-database.pages.dev
+  credit: ""
+integrity:
+  markdown_sha256: c7babe53fd34ecdc63ac1ad4ee5ee014a973513e6bfb50098d19d508bb4f85d9
+  html_sha256: 11f604114686da58fbc1d67d8673647576724d19ebfc11067d34116f88139627
