@@ -4,8 +4,10 @@ author: 张路
 source: https://ai4s.zhanglu.net
 version: "1.0"
 version_date: "2027-01-02"
-status: drafting
-status_note: 正文取自作者 2027-01-02 定稿文档，配图 11 张；封面为本次归档时制作。没有收到公众号草稿已建的消息。标题含空格正好 32 字。
+status: published
+wechat_url: https://mp.weixin.qq.com/s/nVWh-gyLhiw5E31_77-sEQ
+first_published: "2027-01-02"
+status_note: 2027-01-02 已发布。正文取自作者 2027-01-02 定稿文档，配图 11 张；封面为本次归档时制作。标题含空格正好 32 字。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
