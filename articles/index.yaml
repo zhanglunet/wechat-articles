@@ -58,4 +58,5 @@ articles:
     source: https://ai4s.zhanglu.net
     version: "1.0"
     version_date: "2027-01-02"
-    status: drafting
+    first_published: "2027-01-02"
+    status: published
