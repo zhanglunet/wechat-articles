@@ -50,3 +50,12 @@ articles:
     version_date: "2026-12-31"
     first_published: "2026-12-31"
     status: published
+  - slug: 2027-01-02-ai4s-fact-check
+    year: 2027
+    path: 2027/2027-01-02-ai4s-fact-check
+    title: AI 证明了黎曼猜想？这个网站把几十条“AI 突破”逐条查了一遍
+    author: 张路
+    source: https://ai4s.zhanglu.net
+    version: "1.0"
+    version_date: "2027-01-02"
+    status: drafting
