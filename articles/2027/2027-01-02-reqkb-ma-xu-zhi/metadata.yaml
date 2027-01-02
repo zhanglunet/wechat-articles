@@ -1,0 +1,35 @@
+slug: 2027-01-02-reqkb-ma-xu-zhi
+title: 改代码之前，先问一句：会影响谁？——我开源了「码需知」
+author: 张路
+source: https://github.com/zhanglunet/req-code-kb
+version: "1.0"
+version_date: "2027-01-02"
+status: draft_created_unpublished
+status_note: 码需知文章：仓库README与网站2027-01-02实查；盲测数字带乐观口径与端到端无差别结果；百科两本核验52/52与78/78。微信草稿已建未发布，待用户预览发布。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 6
+  cases: 0
+  tables: 0
+  table_data_rows: []
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: reqkb-hero
+  path: assets/hero.png
+  width: 1280
+  height: 720
+optional_covers: []
+infographic:
+  svg: ""
+  png: assets/figure-problem.png
+  png_width: 1080
+  png_height: 1350
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: b8e97887ba85307cde4dfca758ce02eb589ccfe2320adaade515c543146e13ae
+  html_sha256: 6a81f705829fb3665fd00ec373d186b2eb10ce71604e01db730536f55d81d3fb
