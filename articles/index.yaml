@@ -50,3 +50,13 @@ articles:
     version_date: "2026-12-31"
     first_published: "2026-12-31"
     status: published
+
+  - slug: 2027-01-02-reqkb-ma-xu-zhi
+    year: 2027
+    path: 2027/2027-01-02-reqkb-ma-xu-zhi
+    title: 改代码之前，先问一句：会影响谁？——我开源了「码需知」
+    author: 张路
+    source: https://github.com/zhanglunet/req-code-kb
+    version: "1.1"
+    version_date: "2027-01-02"
+    status: draft_created_unpublished

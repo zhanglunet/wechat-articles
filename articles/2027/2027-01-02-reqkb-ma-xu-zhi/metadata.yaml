@@ -1,0 +1,35 @@
+slug: 2027-01-02-reqkb-ma-xu-zhi
+title: 改代码之前，先问一句：会影响谁？——我开源了「码需知」
+author: 张路
+source: https://github.com/zhanglunet/req-code-kb
+version: "1.1"
+version_date: "2027-01-02"
+status: draft_created_unpublished
+status_note: v1.1 按码需知项目转来的改后稿更新（来源 req-code-kb 的 PR 136）；盲测数字带乐观口径与端到端无差别结果。已建的微信草稿是 v1.0 旧稿，待作者同步正文后预览发布。“120 个仓库”未找到出处，保留原文。
+editor_source: markdown
+copyright: 版权归作者张路所有。本篇未授予开放许可。
+structure:
+  chapters: 6
+  cases: 0
+  tables: 0
+  table_data_rows: []
+files:
+  markdown: article.md
+  html: article.html
+cover:
+  role: selected
+  style: reqkb-hero
+  path: assets/hero.png
+  width: 2560
+  height: 1320
+optional_covers: []
+infographic:
+  svg: ""
+  png: assets/figure-problem.png
+  png_width: 2064
+  png_height: 968
+  source: ""
+  credit: ""
+integrity:
+  markdown_sha256: f519201a8b78650db6049ce37f09bc9337edefadbcb6671135cbddff643adc87
+  html_sha256: 3ca05818d447d74c0a4078456885bddba573bb16e15ec4f9a7a2b9a6b9f0c57e
