@@ -1,15 +1,15 @@
 slug: 2027-01-02-ai4s-fact-check
-title: AI 证明了黎曼猜想？这个网站把 43 条“AI 突破”逐条查了一遍
+title: AI 证明了黎曼猜想？这个网站把 45 条“AI 突破”逐条查了一遍
 author: 张路
 source: https://ai4s.zhanglu.net
 version: "1.0"
 version_date: "2027-01-02"
 status: drafting
-status_note: 正文取自作者 2027-01-02 定稿文档，配图 10 张；封面为本次归档时制作。公众号草稿尚未建立。草稿标题去掉空格以符合 32 字上限。
+status_note: 正文取自作者 2027-01-02 定稿文档，配图 11 张；封面为本次归档时制作。公众号草稿尚未建立。草稿标题去掉空格以符合 32 字上限。
 editor_source: markdown
 copyright: 版权归作者张路所有。本篇未授予开放许可。
 structure:
-  chapters: 7
+  chapters: 8
   cases: 0
   tables: 0
   table_data_rows: []
@@ -31,5 +31,5 @@ infographic:
   source: https://ai4s.zhanglu.net
   credit: ""
 integrity:
-  markdown_sha256: cc83018d7536672437ee1a126a1f153cda944e68b22daa6042044b7c58347cda
-  html_sha256: 5bfc98d6bcfe8a43d24809b5e62deba26e9e15ba2b3486dccdc807cc84ed77d6
+  markdown_sha256: 64e94df866729329ab9aad3303b3a114e4cf071f27550c9e2880f4a929edd222
+  html_sha256: ef5bd60d1353b54f9292fd703d19aae8fca46f9ce609169291f5874b6c04c755
